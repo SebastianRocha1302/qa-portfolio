@@ -3,3 +3,8 @@ from playwright.sync_api import Page, expect
 def test_titulo_google (page: Page):
     page.goto("https://www.google.com/")
     expect(page).to_have_title("Google")
+
+def test_buscador_google(page: Page):
+    page.goto("https://www.google.com/")
+    caja_busqueda = page.locator("[name='q']")
+    expect(caja_busqueda).to_be_visible()
