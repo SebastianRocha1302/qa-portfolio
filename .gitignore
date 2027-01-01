@@ -2,3 +2,11 @@
 __pycache__/
 *.pyc
 venv/
+
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+test-results/
+.env
+.DS_Store
